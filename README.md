@@ -1,4 +1,5 @@
 # MAITO'S SECURE STORAGE 🔒
+>### Auteur : AIT OURAJLI MOHAMED
 
 Bienvenue dans le dépôt officiel de **MAITO'S SECURE VAULT** (Implémentation du LAB 14). Ce projet Android hors-ligne a pour objectif de démontrer l'utilisation exhaustive et sécurisée de toutes les méthodes de persistance locale disponibles sous Android.
 
